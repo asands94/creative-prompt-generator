@@ -62,7 +62,6 @@ const emotions = [
 ]
 
 // Cached Elements
-
 const button = document.querySelector('button')
 const characterText = document.querySelector('.character')
 const actionText = document.querySelector('.action')
@@ -71,9 +70,10 @@ const emotionText = document.querySelector('.emotion')
 const inputs = document.querySelectorAll('input')
 
 // Variables
-let inputType = []
+let inputTypes = []
 
 // Functions
+// Main function
 function generatePrompt() {
     const character = randomizeArray(characters)
 
@@ -87,16 +87,11 @@ function generatePrompt() {
     emotionText.textContent = `Emotion: ${emotion}`
 }
 
+// Helper function
 function randomizeArray(array) {
-    inputs.forEach((input) => {
-        if (input.checked) {
-            inputType.push(input.id)
-        }
-    })
-
     if (array[0].type) {
         const filteredArray = array.filter((arr) => {
-            return inputType.includes(arr.type)
+            return inputTypes.includes(arr.type)
         })
         const arrayIdx = Math.floor(Math.random() * filteredArray.length)
         const item = filteredArray[arrayIdx]
@@ -110,5 +105,29 @@ function randomizeArray(array) {
     }
 }
 
+function checkInput(e) {
+    if (inputTypes.length > 0) {
+        button.disabled = false
+    }
+
+    if (e.target.checked && !inputTypes.includes(e.target.id)) {
+        inputTypes.push(e.target.id)
+    } else if (!e.target.checked) {
+        const currentInput = (input) => input === e.target.id
+        const currentIndex = inputTypes.findIndex(currentInput)
+        inputTypes.splice(currentIndex, 1)
+    }
+
+    console.log(inputTypes.length)
+    console.log(inputTypes)
+    console.log(button.disabled)
+}
+
 // Event Listeners
 button.addEventListener('click', generatePrompt)
+
+inputs.forEach(function (input) {
+    input.addEventListener('click', function (e) {
+        checkInput(e)
+    })
+})
