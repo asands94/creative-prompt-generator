@@ -47,17 +47,10 @@ const locationText = document.querySelector('.location')
 const emotionText = document.querySelector('.emotion')
 
 function generatePrompt() {
-    const characterIdx = randomizeArray(characters)
-    const character = characters[characterIdx]
-
-    const actionIdx = randomizeArray(actions)
-    const action = actions[actionIdx]
-
-    const locationIdx = randomizeArray(locations)
-    const location = locations[locationIdx]
-
-    const emotionIdx = randomizeArray(emotions)
-    const emotion = emotions[emotionIdx]
+    const character = randomizeArray(characters)
+    const action = randomizeArray(actions)
+    const location = randomizeArray(locations)
+    const emotion = randomizeArray(emotions)
 
     characterText.textContent = `Character: ${character} `
     actionText.textContent = `Action: ${action}`
@@ -66,7 +59,10 @@ function generatePrompt() {
 }
 
 function randomizeArray(array) {
-    return Math.floor(Math.random() * array.length)
+    const arrayIdx = Math.floor(Math.random() * array.length)
+    const item = array[arrayIdx]
+    console.log(item)
+    return item
 }
 
 button.addEventListener('click', generatePrompt)
