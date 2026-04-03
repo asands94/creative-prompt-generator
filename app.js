@@ -34,6 +34,7 @@ const actions = [
     'eating',
     'drinking',
     'sitting',
+    'gardening',
 ]
 const locations = [
     'barn',
@@ -43,6 +44,10 @@ const locations = [
     'cabin',
     'city',
     'cemetery',
+    'flower field',
+    'desert',
+    'airplane',
+    'farm',
 ]
 const emotions = [
     'happy',
