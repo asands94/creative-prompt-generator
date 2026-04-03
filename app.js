@@ -1,3 +1,4 @@
+// Data
 const characters = [
     { type: 'animal', name: 'duck' },
     { type: 'animal', name: 'frog' },
@@ -60,6 +61,8 @@ const emotions = [
     'surprised',
 ]
 
+// Cached Elements
+
 const button = document.querySelector('button')
 const characterText = document.querySelector('.character')
 const actionText = document.querySelector('.action')
@@ -67,6 +70,10 @@ const locationText = document.querySelector('.location')
 const emotionText = document.querySelector('.emotion')
 const inputs = document.querySelectorAll('input')
 
+// Variables
+let inputType = []
+
+// Functions
 function generatePrompt() {
     const character = randomizeArray(characters)
 
@@ -81,8 +88,6 @@ function generatePrompt() {
 }
 
 function randomizeArray(array) {
-    let inputType = []
-
     inputs.forEach((input) => {
         if (input.checked) {
             inputType.push(input.id)
@@ -105,4 +110,5 @@ function randomizeArray(array) {
     }
 }
 
+// Event Listeners
 button.addEventListener('click', generatePrompt)
