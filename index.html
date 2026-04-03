@@ -9,6 +9,33 @@
     </head>
     <body>
         <h1>Generate a Creative Prompt</h1>
+        <fieldset>
+            <legend>Character Type:</legend>
+            <div>
+                <input type="checkbox" id="animal" name="animal" checked />
+                <label for="animal">Animal</label>
+            </div>
+            <div>
+                <input
+                    type="checkbox"
+                    id="supernatural-being"
+                    name="supernatural-being"
+                />
+                <label for="supernatural-being">Supernatural Being</label>
+            </div>
+            <div>
+                <input
+                    type="checkbox"
+                    id="supernatural-creature"
+                    name="supernatural-creature"
+                />
+                <label for="supernatural-creature">Supernatural Creature</label>
+            </div>
+            <div>
+                <input type="checkbox" id="human" name="human" />
+                <label for="human">Human</label>
+            </div>
+        </fieldset>
         <button>Click for prompt</button>
         <p class="character"></p>
         <p class="action"></p>

@@ -1,13 +1,16 @@
 const characters = [
-    'vampire',
-    'dragon',
-    'witch',
-    'wizard',
-    'duck',
-    'frog',
-    'fish',
-    'person',
-    'werewolf',
+    { type: 'animal', name: 'duck' },
+    { type: 'animal', name: 'frog' },
+    { type: 'animal', name: 'fish' },
+    { type: 'supernatural-being', name: 'vampire' },
+    { type: 'supernatural-being', name: 'witch' },
+    { type: 'supernatural-being', name: 'wizard' },
+    { type: 'supernatural-being', name: 'werewolf' },
+    { type: 'human', name: 'child' },
+    { type: 'human', name: 'teenager' },
+    { type: 'human', name: 'adult' },
+    { type: 'human', name: 'elder' },
+    { type: 'supernatural-creature', name: 'dragon' },
 ]
 const actions = [
     'running',
@@ -52,7 +55,7 @@ function generatePrompt() {
     const location = randomizeArray(locations)
     const emotion = randomizeArray(emotions)
 
-    characterText.textContent = `Character: ${character} `
+    characterText.textContent = `Character: ${character.name} `
     actionText.textContent = `Action: ${action}`
     locationText.textContent = `Location: ${location}`
     emotionText.textContent = `Emotion: ${emotion}`
