@@ -61,7 +61,6 @@ function generatePrompt() {
 function randomizeArray(array) {
     const arrayIdx = Math.floor(Math.random() * array.length)
     const item = array[arrayIdx]
-    console.log(item)
     return item
 }
 
