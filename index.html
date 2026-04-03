@@ -9,11 +9,15 @@
     </head>
     <body>
         <h1>Generate a Creative Prompt</h1>
+        <h2>
+            Pick a character type then get a prompt for a character, action,
+            location, and emotion.
+        </h2>
         <fieldset>
             <legend>Character Type:</legend>
             <div>
                 <input type="checkbox" id="animal" name="animal" />
-                <label for="animal">Animal</label>
+                <label for="animal">🐇 Animal</label>
             </div>
             <div>
                 <input
@@ -21,7 +25,7 @@
                     id="mythical-human"
                     name="mythical-human"
                 />
-                <label for="mythical-human">Mythical Human</label>
+                <label for="mythical-human">🧜‍♀️ Mythical Human</label>
             </div>
             <div>
                 <input
@@ -29,15 +33,15 @@
                     id="mythical-creature"
                     name="mythical-creature"
                 />
-                <label for="mythical-creature">Mythical Creature</label>
+                <label for="mythical-creature">🐉 Mythical Creature</label>
             </div>
             <div>
                 <input type="checkbox" id="human" name="human" />
-                <label for="human">Human</label>
+                <label for="human">🤷🏽 Human</label>
             </div>
         </fieldset>
 
-        <button>Click for prompt</button>
+        <button disabled>Get Prompt</button>
         <p class="character"></p>
         <p class="action"></p>
         <p class="location"></p>
