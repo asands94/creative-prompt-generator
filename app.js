@@ -109,16 +109,13 @@ function checkInput(e) {
     if (e.target.checked && !inputTypes.includes(e.target.id)) {
         inputTypes.push(e.target.id)
         button.disabled = false
-        console.log('condition 1')
     } else if (!e.target.checked && inputTypes.length === 1) {
-        console.log('condition 2')
         button.disabled = true
         inputTypes = []
     } else if (!e.target.checked) {
         const currentInput = (input) => input === e.target.id
         const currentIndex = inputTypes.findIndex(currentInput)
         inputTypes.splice(currentIndex, 1)
-        console.log('condition 3')
     }
 }
 
