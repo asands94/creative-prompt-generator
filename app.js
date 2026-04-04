@@ -85,6 +85,11 @@ function generatePrompt() {
     actionText.textContent = `Action: ${action}`
     locationText.textContent = `Location: ${location}`
     emotionText.textContent = `Emotion: ${emotion}`
+
+    characterText.classList.add('visible')
+    actionText.classList.add('visible')
+    locationText.classList.add('visible')
+    emotionText.classList.add('visible')
 }
 
 // Helper function

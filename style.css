@@ -13,15 +13,15 @@ button {
     margin: 20px 0;
 }
 
-.character,
-.location,
-.action,
-.emotion {
-    background: rgb(244, 191, 92);
+.visible {
     width: 100%;
     text-align: center;
     padding: 40px 0;
     margin: 0;
+}
+
+.character {
+    background: rgb(244, 191, 92);
 }
 
 .action {
